@@ -353,64 +353,74 @@ Bronze is an alloy consisting primarily of copper, commonly with about 12% tin a
 			<soundDrop>Standard_Drop</soundDrop>
 		</value>
 	</Operation>
-	<Operation Class="PatchOperationAdd">
-		<xpath>Defs/ThingDef[defName="NorbalMeleeWeapon_ShortSword"]/weaponTags</xpath>
-		<value>
-			<li>CE_OneHandedWeapon</li>
-		</value>
-	</Operation>
-	<Operation Class="SK.PatchOperationReplaceExtended">
-		<xpath>Defs/ThingDef[defName="NorbalMeleeWeapon_ShortSword"]/tools/li[1]</xpath>
-		<value Merge="true">
-			<armorPenetrationBlunt>4</armorPenetrationBlunt>
-		</value>
-	</Operation>
-	<Operation Class="SK.PatchOperationReplaceExtended">
-		<xpath>Defs/ThingDef[defName="NorbalMeleeWeapon_ShortSword"]/tools/li[2]</xpath>
-		<value Merge="true">
-			<cooldownTime>1.4</cooldownTime>
-			<chanceFactor>1</chanceFactor>
-			<armorPenetrationBlunt>1.2</armorPenetrationBlunt>
-			<armorPenetrationSharp>5.0</armorPenetrationSharp>
-		</value>
-	</Operation>
-	<Operation Class="SK.PatchOperationReplaceExtended">
-		<xpath>Defs/ThingDef[defName="NorbalMeleeWeapon_ShortSword"]/tools/li[3]</xpath>
-		<value Merge="true">
-			<power>17</power>
-			<cooldownTime>1.5</cooldownTime>
-			<armorPenetrationBlunt>6.0</armorPenetrationBlunt>
-		</value>
-	</Operation>
-	<Operation Class="SK.PatchOperationReplaceExtended">
+	<!-- HSK 1.7 renamed its Norbal melee weapons (NorbalMeleeWeapon_* -> MeleeWeapon_LongSeax/RuneSword/WarAxe/BattleAxe,
+	     melee texture overhaul, Nov 2026), so these operations found no target and logged five errors on 1.7.
+	     Guarded so they still apply wherever the old def exists and do nothing where it does not. -->
+	<Operation Class="PatchOperationConditional">
 		<xpath>Defs/ThingDef[defName="NorbalMeleeWeapon_ShortSword"]</xpath>
-		<value Merge="true">
-			<label>+Ulfbert+</label>
-			<description>TYPE: 1H Balanced Frontline Weapon
-TIER: Medieval
-+ Balanced Defense and Damage
-- Difficult to make
+		<match Class="PatchOperationSequence">
+			<operations>
+			<Operation Class="PatchOperationAdd">
+					<xpath>Defs/ThingDef[defName="NorbalMeleeWeapon_ShortSword"]/weaponTags</xpath>
+					<value>
+						<li>CE_OneHandedWeapon</li>
+					</value>
+				</Operation>
+				<Operation Class="SK.PatchOperationReplaceExtended">
+					<xpath>Defs/ThingDef[defName="NorbalMeleeWeapon_ShortSword"]/tools/li[1]</xpath>
+					<value Merge="true">
+						<armorPenetrationBlunt>4</armorPenetrationBlunt>
+					</value>
+				</Operation>
+				<Operation Class="SK.PatchOperationReplaceExtended">
+					<xpath>Defs/ThingDef[defName="NorbalMeleeWeapon_ShortSword"]/tools/li[2]</xpath>
+					<value Merge="true">
+						<cooldownTime>1.4</cooldownTime>
+						<chanceFactor>1</chanceFactor>
+						<armorPenetrationBlunt>1.2</armorPenetrationBlunt>
+						<armorPenetrationSharp>5.0</armorPenetrationSharp>
+					</value>
+				</Operation>
+				<Operation Class="SK.PatchOperationReplaceExtended">
+					<xpath>Defs/ThingDef[defName="NorbalMeleeWeapon_ShortSword"]/tools/li[3]</xpath>
+					<value Merge="true">
+						<power>17</power>
+						<cooldownTime>1.5</cooldownTime>
+						<armorPenetrationBlunt>6.0</armorPenetrationBlunt>
+					</value>
+				</Operation>
+				<Operation Class="SK.PatchOperationReplaceExtended">
+					<xpath>Defs/ThingDef[defName="NorbalMeleeWeapon_ShortSword"]</xpath>
+					<value Merge="true">
+						<label>+Ulfbert+</label>
+						<description>TYPE: 1H Balanced Frontline Weapon
+			TIER: Medieval
+			+ Balanced Defense and Damage
+			- Difficult to make
 
-A one-handed sword used by Norbal warriors, often with a shield. Forged from Wootz crucible steel, possibly imported from the other side of the continent. Design is similar to the Legion's Spatha - the sword that eventually replaced the gladius.</description>
-			<graphicData>
-				<texPath>Things/Weapons/Ulfbert</texPath>
-			</graphicData>
-			<costStuffCount>20</costStuffCount>
-			<costList>
-				<WootzSteel>50</WootzSteel>
-			</costList>
-			<statBases>
-				<WorkToMake>7500</WorkToMake>
-				<Mass>2.2</Mass>
-			</statBases>
-			<equippedStatOffsets>
-				<MeleeCritChance>0.35</MeleeCritChance>
-				<MeleeDodgeChance>0.4</MeleeDodgeChance>
-			</equippedStatOffsets>
-			<recipeMaker>
-				<researchPrerequisite>Steel_B1</researchPrerequisite>
-			</recipeMaker>
-		</value>
+			A one-handed sword used by Norbal warriors, often with a shield. Forged from Wootz crucible steel, possibly imported from the other side of the continent. Design is similar to the Legion's Spatha - the sword that eventually replaced the gladius.</description>
+						<graphicData>
+							<texPath>Things/Weapons/Ulfbert</texPath>
+						</graphicData>
+						<costStuffCount>20</costStuffCount>
+						<costList>
+							<WootzSteel>50</WootzSteel>
+						</costList>
+						<statBases>
+							<WorkToMake>7500</WorkToMake>
+							<Mass>2.2</Mass>
+						</statBases>
+						<equippedStatOffsets>
+							<MeleeCritChance>0.35</MeleeCritChance>
+							<MeleeDodgeChance>0.4</MeleeDodgeChance>
+						</equippedStatOffsets>
+						<recipeMaker>
+							<researchPrerequisite>Steel_B1</researchPrerequisite>
+						</recipeMaker>
+					</value>
+				</Operation>
+			</operations>
+		</match>
 	</Operation>
 	<Operation Class="SK.PatchOperationReplaceExtended">
 		<xpath>Defs/ThingDef[defName="MeleeWeapon_Scimitar"]/tools/li[3]</xpath>
