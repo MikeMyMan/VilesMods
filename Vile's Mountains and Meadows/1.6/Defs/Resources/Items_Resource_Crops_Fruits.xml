@@ -9,7 +9,7 @@
 		<description>Cloudberries are small, amber colored, sweet, raspberry-like fruits that grow on Cloudberry Plants. Marevlous to eat when raw.</description>
 		<possessionCount>10</possessionCount>
 		<graphicData>
-			<texPath>Things/Fruits/cloudberries</texPath>
+			<texPath>Unused/Food/cloudberries</texPath>
 		</graphicData>
 		<statBases>
 			<MarketValue>6</MarketValue>
