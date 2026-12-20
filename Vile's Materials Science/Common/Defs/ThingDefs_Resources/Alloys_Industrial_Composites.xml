@@ -162,7 +162,7 @@ Plexiglass is transparent Polymethyl methacrylate, or acrylic glass. It's strong
 		</thingCategories>
 		<smeltable>true</smeltable>
 		<stuffProps>
-            <appearance>Cladding</appearance>
+            <appearance MayRequire="xenomacabre.hcskwallsandfloorsreduxeno">Cladding</appearance>
 			<stuffAdjective>Plexiglass</stuffAdjective>
 			<categories>
 				<li>Plastic</li>
@@ -256,7 +256,7 @@ Riding the line between a commodity and engineering plastic, Acrylonitrile-butad
 		</thingCategories>
 		<smeltable>true</smeltable>
 		<stuffProps>
-            <appearance>Cladding</appearance>
+            <appearance MayRequire="xenomacabre.hcskwallsandfloorsreduxeno">Cladding</appearance>
 			<stuffAdjective>ABS</stuffAdjective>
 			<categories>
 				<li>Plastic</li>
@@ -450,7 +450,7 @@ Glass-fiber reinforced plastic is a composite material of glass fibers set into 
 		</thingCategories>
 		<smeltable>true</smeltable>
 		<stuffProps>
-            <appearance>Cladding</appearance>
+            <appearance MayRequire="xenomacabre.hcskwallsandfloorsreduxeno">Cladding</appearance>
 			<stuffAdjective>Fiberglass</stuffAdjective>
 			<categories>	
 				<li>Plastic</li>

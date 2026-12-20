@@ -77,7 +77,7 @@ Efficiency: 20%</description>
 								<li>Kindling</li>
 							 	<li>Charcoal</li>
 								<li>Coal</li>
-								<li>Coke</li>
+								<li MayRequire="vitech.metallurgy">Coke</li>
 							</thingDefs>
 						</fuelFilter>
 			</li>
