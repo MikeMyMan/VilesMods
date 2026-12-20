@@ -139,7 +139,7 @@
 		</stuffCategories>
 		<costStuffCount>4</costStuffCount>
 		<costList>
-			<TFJ_Tool_Woodcutting_Handaxe>1</TFJ_Tool_Woodcutting_Handaxe>
+			<Tool_Woodcutting_Handaxe>1</Tool_Woodcutting_Handaxe>
 		</costList>
 		<minifiedDef>MinifiedThing</minifiedDef>
 		<statBases>

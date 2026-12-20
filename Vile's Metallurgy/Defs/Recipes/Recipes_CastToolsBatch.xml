@@ -31,7 +31,7 @@
 			</disallowedThingDefs>
 		</fixedIngredientFilter>
 		<products>
-			<TFJ_Tool_Woodcutting_Handaxe>3</TFJ_Tool_Woodcutting_Handaxe>    
+			<Tool_Woodcutting_Handaxe>3</Tool_Woodcutting_Handaxe>    
 		</products>
 		<skillRequirements>
 			<Crafting>3</Crafting>
@@ -73,7 +73,7 @@
 			</disallowedThingDefs>
 		</fixedIngredientFilter>
 		<products>
-			<TFJ_Tool_Mining_Pickaxe>3</TFJ_Tool_Mining_Pickaxe>    
+			<Tool_Mining_Pickaxe>3</Tool_Mining_Pickaxe>    
 		</products>
 		<skillRequirements>
 			<Crafting>3</Crafting>
@@ -115,7 +115,7 @@
 			</disallowedThingDefs>
 		</fixedIngredientFilter>
 		<products>
-			<TFJ_Tool_Building_Hammer>4</TFJ_Tool_Building_Hammer>    
+			<Tool_Building_Hammer>4</Tool_Building_Hammer>    
 		</products>
 		<skillRequirements>
 			<Crafting>3</Crafting>
@@ -154,7 +154,7 @@
 			</categories>
 		</fixedIngredientFilter>
 		<products>
-			<TFJ_Tool_Sickle>3</TFJ_Tool_Sickle>    
+			<Tool_Sickle>3</Tool_Sickle>    
 		</products>
 		<skillRequirements>
 			<Crafting>3</Crafting>
@@ -193,7 +193,7 @@
 			</categories>
 		</fixedIngredientFilter>
 		<products>
-			<TFJ_Tool_Hoe>3</TFJ_Tool_Hoe>    
+			<Tool_Hoe>3</Tool_Hoe>    
 		</products>
 		<skillRequirements>
 			<Crafting>3</Crafting>
