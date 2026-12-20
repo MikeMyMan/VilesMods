@@ -141,6 +141,9 @@
 		<costList>
 			<Tool_Woodcutting_Handaxe>1</Tool_Woodcutting_Handaxe>
 		</costList>
+		<!-- the game cannot refund a tool made of a material and logs an error for it -->
+		<resourcesFractionWhenDeconstructed>0</resourcesFractionWhenDeconstructed>
+		<leaveResourcesWhenKilled>false</leaveResourcesWhenKilled>
 		<minifiedDef>MinifiedThing</minifiedDef>
 		<statBases>
 			<WorkToBuild>400</WorkToBuild>
