@@ -52,6 +52,9 @@
 			<thingDefs>
 				<li>RawGiantLeaf</li>
 				<li>Rawonion</li>
+				<li>Alcohol_Wine</li>
+				<li>Alcohol_BerryWine</li>
+				<li>Alcohol_Cider</li>
 			</thingDefs>
 			<categories>
 				<li>ExtraPlantFoodRaw</li>
@@ -65,6 +68,9 @@
 			<thingDefs>
 				<li>RawGiantLeaf</li>
 				<li>Rawonion</li>
+				<li>Alcohol_Wine</li>
+				<li>Alcohol_BerryWine</li>
+				<li>Alcohol_Cider</li>
 			</thingDefs>
 			<categories>
 				<li>ExtraPlantFoodRaw</li>
