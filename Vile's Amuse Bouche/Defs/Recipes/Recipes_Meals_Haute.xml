@@ -63,9 +63,6 @@
 				<li>ExtraPlantFoodRaw</li>
 				<li>LuxuryStuffs</li>
 			</categories>
-			<specialFiltersToDisallow>
-				<li>AllowPlantFood</li>
-			</specialFiltersToDisallow>
 		</fixedIngredientFilter>
 		<defaultIngredientFilter>		
 			<thingDefs>
@@ -167,9 +164,6 @@
 			<categories>
 				<li>LuxuryStuffs</li>
 			</categories>
-			<specialFiltersToDisallow>
-				<li>AllowPlantFood</li>
-			</specialFiltersToDisallow>
 		</fixedIngredientFilter>
 		<defaultIngredientFilter>
 			<thingDefs>
@@ -282,9 +276,6 @@
 			<categories>
 				<li>LuxuryStuffs</li>
 			</categories>
-			<specialFiltersToDisallow>
-				<li>AllowPlantFood</li>
-			</specialFiltersToDisallow>
 		</fixedIngredientFilter>
 		<defaultIngredientFilter>
 			<thingDefs>

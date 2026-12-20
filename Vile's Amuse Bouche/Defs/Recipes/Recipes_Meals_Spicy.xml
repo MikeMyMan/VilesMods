@@ -153,9 +153,6 @@
 				<li>MeatRaw</li>
 				<li>LuxuryStuffs</li>
 			</categories>
-			<specialFiltersToDisallow>
-				<li>AllowPlantFood</li>
-			</specialFiltersToDisallow>
 		</fixedIngredientFilter>
 		<defaultIngredientFilter>
 			<thingDefs>
@@ -254,9 +251,6 @@
 				<li>MeatRaw</li>
 				<li>LuxuryStuffs</li>
 			</categories>
-			<specialFiltersToDisallow>
-				<li>AllowPlantFood</li>
-			</specialFiltersToDisallow>
 		</fixedIngredientFilter>
 		<defaultIngredientFilter>
 			<thingDefs>
