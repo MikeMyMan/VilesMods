@@ -150,7 +150,7 @@
 		<label>Cornbread</label>
 		<description>A very simple baked loaf of bread made from corn meal.</description>
 		<graphicData>
-			<texPath>Things/Item/Meal/cornbread</texPath>
+			<texPath>Unused/Food/cornbread</texPath>
 			<graphicClass>Graphic_Single</graphicClass>
 		</graphicData>
 		<statBases>
@@ -183,7 +183,7 @@
 		<label>Cornbran raisin muffin</label>
 		<description>Healthy 80% (.6 Nutr, Awful) &#xA; A multigrain muffin. With, ugh, raisins.</description>
 		<graphicData>
-			<texPath>Things/Item/Meal/cornbreadmuffin</texPath>
+			<texPath>Unused/Food/cornbreadmuffin</texPath>
 			<graphicClass>Graphic_Single</graphicClass>
 		</graphicData>
 		<statBases>

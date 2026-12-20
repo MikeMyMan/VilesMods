@@ -8,7 +8,7 @@
 		<label>stir fry</label>
 		<description>.8 Nutr, Fine &#xA; Meat and veggies in a pan, fried.</description>
 		<graphicData>
-			<texPath>Things/Item/Meal128/StirFry</texPath>
+			<texPath>Things/Food/Meals/StirFry</texPath>
 			<graphicClass>Graphic_MealVariants</graphicClass>
 		</graphicData>
 		<statBases>
@@ -38,7 +38,7 @@
 		<label>carnivore stir fry</label>
 		<description>.8 Nutr, Fine &#xA; Meat and other ingredients in a pan, fried.</description>
 		<graphicData>
-			<texPath>Things/Item/Meal128/CarnivoreStirFry</texPath>
+			<texPath>Unused/Food/CarnivoreStirFry</texPath>
 			<graphicClass>Graphic_StackCount</graphicClass>
 		</graphicData>
 		<statBases>
@@ -68,7 +68,7 @@
 		<label>vegetarian stir fry</label>
 		<description>.8 Nutr, Fine &#xA; Assorted vggies in a pan, fried.</description>
 		<graphicData>
-			<texPath>Things/Item/Meal128/VegetarianStirFry</texPath>
+			<texPath>Unused/Food/VegetarianStirFry</texPath>
 			<graphicClass>Graphic_StackCount</graphicClass>
 		</graphicData>
 		<statBases>
@@ -100,7 +100,7 @@
 		<label>pan-seared steak</label>
 		<description>.75 Nutr, Lavish  &#xA; Pan-seared steak cuts of prime meat or Tofu, garnished with vegetables.</description>
 		<graphicData>
-			<texPath>Things/Item/Meal128/SteakDinner</texPath>
+			<texPath>Things/Food/Meals/SteakDinner</texPath>
 			<graphicClass>Graphic_MealVariants</graphicClass>
 		</graphicData>
 		<statBases>
@@ -130,7 +130,7 @@
 		<label>surf 'n' turf</label>
 		<description>.75 Nutr, Lavish  &#xA; A lavish course comprised of seafood and prime meat.</description>
 		<graphicData>
-			<texPath>Things/Item/Meal128/SurfNTurf</texPath>
+			<texPath>Unused/Food/SurfNTurf</texPath>
 			<graphicClass>Graphic_StackCount</graphicClass>
 		</graphicData>	
 		<statBases>
@@ -160,7 +160,7 @@
 		<label>beans 'n' greens</label>
 		<description>.75 Nutr, Lavish  &#xA; A lavish course comprised of Bean Curd (aka Tofu) and Vegetable.</description>
 		<graphicData>
-			<texPath>Things/Item/Meal128/BeanNGreen</texPath>
+			<texPath>Unused/Food/BeanNGreen</texPath>
 			<graphicClass>Graphic_StackCount</graphicClass>
 		</graphicData>
 		<statBases>
