@@ -61,7 +61,7 @@ Seasoned burn rate: 1.6 hrs</description>
 	</costList>
 </ThingDef>	
 	<ThingDef ParentName="FirewoodSeasonedBase">
-		<defName>FirewoodSeasoned_Pine</defName>
+		<defName>FirewoodSeasoned_StonePine</defName>
 		<label>stonepine firewood, seasoned</label>
 		<graphicData>
 				<color>(194, 142, 74)</color>
@@ -233,4 +233,55 @@ Burn rate: 2.8 hrs</description>
 
 
 
+	<!-- both kinds of firewood had a seasoned form, but no way to season them -->
+	<RecipeDef ParentName="SeasonFirewoodBase" Class="UniversalFermenterSK.RecipeDef_UF" MayRequire="ViTech.HCSKWood">
+		<defName>SeasonFirewood_StonePine</defName>
+		<label>season stonepine</label>
+		<description>Burns 45% more efficiently. Takes 15 days to season.</description>
+		<ingredients>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>Firewood_StonePine</li>
+					</thingDefs>
+				</filter>
+				<count>15</count>
+			</li>
+		</ingredients>
+		<fixedIngredientFilter>
+			<thingDefs>
+				<li>Firewood_StonePine</li>
+			</thingDefs>
+		</fixedIngredientFilter>
+		<products>
+			<FirewoodSeasoned_StonePine>15</FirewoodSeasoned_StonePine>
+		</products>
+		<processDays>15</processDays>
+		<graphicSuffix>_filled</graphicSuffix>
+	</RecipeDef>
+	<RecipeDef ParentName="SeasonFirewoodBase" Class="UniversalFermenterSK.RecipeDef_UF" MayRequire="ViTech.HCSKWood">
+		<defName>SeasonFirewood_HolmOak</defName>
+		<label>season holm oak</label>
+		<description>Burns 40% more efficiently. Takes 60 days to season.</description>
+		<ingredients>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>Firewood_HolmOak</li>
+					</thingDefs>
+				</filter>
+				<count>15</count>
+			</li>
+		</ingredients>
+		<fixedIngredientFilter>
+			<thingDefs>
+				<li>Firewood_HolmOak</li>
+			</thingDefs>
+		</fixedIngredientFilter>
+		<products>
+			<FirewoodSeasoned_HolmOak>15</FirewoodSeasoned_HolmOak>
+		</products>
+		<processDays>60</processDays>
+		<graphicSuffix>_filled</graphicSuffix>
+	</RecipeDef>
 </Defs>

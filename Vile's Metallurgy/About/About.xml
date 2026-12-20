@@ -14,14 +14,9 @@
 			<downloadUrl>https://github.com/skyarkhangel/Hardcore-SK</downloadUrl>
 		</li>
 		<li>
-			<packageId>skyarkhangel.realisticterraform</packageId>
-			<displayName>HMC Realistic Terraforming</displayName>
-			<downloadUrl>https://github.com/skyarkhangel/Hardcore-SK</downloadUrl>
-		</li>
-		<li>
-			<packageId>skyarkhangel.realisticterraform</packageId>
-			<displayName>HMC Realistic Terraforming</displayName>
-			<downloadUrl>https://github.com/skyarkhangel/Hardcore-SK</downloadUrl>
+			<packageId>jamaicancastle.RF.fertilefields</packageId>
+			<displayName>Fertile Fields (part of Hardcore SK)</displayName>
+			<downloadUrl>https://github.com/HardcoreSK/Hardcore-SK</downloadUrl>
 		</li>
 		<li>
 			<packageId>zacharyfoster.minerals</packageId>
@@ -46,6 +41,7 @@
 		
 	</modDependencies>
 	<loadAfter>
+		<li>hsk.module.mods</li>
 		<li>ViTech.MedievalOverhaul</li>
 	</loadAfter>
 	<description>

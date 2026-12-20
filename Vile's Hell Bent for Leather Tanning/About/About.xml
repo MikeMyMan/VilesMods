@@ -9,6 +9,7 @@
     </supportedVersions>
 	<packageId>vitech.leathertanning</packageId>
 	<loadAfter>
+		<li>hsk.module.mods</li>
 		<li>JPT.SoftWarmBedsHSK</li>
 	</loadAfter>
 	<description>
