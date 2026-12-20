@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Patch>
+	<!-- HSK's core module rewrites its recipes of the same name after loading, so the definitions in this mod's Defs folder are lost.
+	     These are the same definitions again, applied after HSK's. Keep both in step. -->
+	<Operation Class="PatchOperationReplace">
+		<xpath>Defs/RecipeDef[defName="Make_Patchleather"]</xpath>
+		<value>
+		<RecipeDef>
+		<defName>Make_Patchleather</defName>
+		<label>make bonded leather</label>
+		<description>Combine various leather scraps with a bonding material, such as rubber or polymers. The process is similar to making paper.</description>
+		<jobString>Making bonded leather.</jobString>
+		<workSpeedStat>TailoringSpeed</workSpeedStat>
+		<effectWorking>Tailor</effectWorking>
+		<soundWorking>Recipe_Tailor</soundWorking>
+		<workAmount>400</workAmount>
+		<allowMixingIngredients>true</allowMixingIngredients>
+		<targetCountAdjustment>50</targetCountAdjustment>
+		<recipeUsers>
+			<li>LeatherworkerTable</li>
+			<li>TableLoom</li>
+		</recipeUsers>
+		<ingredients>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>Leather_Scraps</li>
+					</thingDefs>
+				</filter>
+				<count>50</count>
+			</li>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>Rubber</li>
+						<li>Polymers</li>
+					</thingDefs>
+				</filter>
+				<count>5</count>
+			</li>
+		</ingredients>
+		<fixedIngredientFilter>
+			<thingDefs>
+				<li>Leather_Scraps</li>
+				<li>Rubber</li>
+				<li>Polymers</li>
+			</thingDefs>
+		</fixedIngredientFilter>
+		<products>
+			<Leather_Patch>30</Leather_Patch>
+		</products>
+		<workSkill>Crafting</workSkill>
+		<researchPrerequisite>Apparel_B1</researchPrerequisite>
+	</RecipeDef>
+		</value>
+	</Operation>
+</Patch>

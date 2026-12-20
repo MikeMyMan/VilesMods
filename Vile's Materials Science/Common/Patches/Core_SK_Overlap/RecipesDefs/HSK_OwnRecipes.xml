@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Patch>
+	<!-- HSK's core module rewrites its recipes of the same name after loading, so the definitions in this mod's Defs folder are lost.
+	     These are the same definitions again, applied after HSK's. Keep both in step. -->
+	<Operation Class="PatchOperationReplace">
+		<xpath>Defs/RecipeDef[defName="Make_ComponentIndustrial"]</xpath>
+		<value>
+		<RecipeDef>
+		<defName>Make_ComponentIndustrial</defName>
+		<label>Make threaded fasteners</label>
+		<description>Make threaded fasteners from metal. Screws and bolts. Early industrial tech. Produces 10.</description>
+		<jobString>Making threaded fasteners.</jobString>
+		<workAmount>2000</workAmount>
+		<workSpeedStat>SmithingSpeed</workSpeedStat>
+		<effectWorking>Smith</effectWorking>
+		<soundWorking>Recipe_Machining</soundWorking>
+		<recipeUsers>
+			<li>FabricationBench</li>
+			<li>AdvToolBench</li>
+		</recipeUsers>
+		<ingredients>
+			<li>
+				<filter>
+					<categories>
+						<li>SLDBar</li>
+						<li>USLDBar</li>
+					</categories>
+				</filter>
+				<count>30</count>
+			</li>
+		</ingredients>
+		<fixedIngredientFilter>
+			<categories>
+				<li>SLDBar</li>
+				<li>USLDBar</li>
+			</categories>
+		</fixedIngredientFilter>
+		<defaultIngredientFilter>
+			<thingDefs>
+				<li>FerrosiliconAlloy</li>	
+				<li>Steel</li>			
+			</thingDefs>
+			<!--<disallowedThingDefs>
+				<li>FerrosiliconAlloy</li>
+				<li>CupronickelAlloy</li>
+			</disallowedThingDefs>-->
+		</defaultIngredientFilter>
+		<products>
+			<ComponentIndustrial>10</ComponentIndustrial>
+		</products>
+		<skillRequirements>
+			<Crafting>3</Crafting>
+		</skillRequirements>
+		<workSkill>Crafting</workSkill>
+		<workSkillLearnFactor>0.8</workSkillLearnFactor>
+		<researchPrerequisite>Craft_0</researchPrerequisite>
+	</RecipeDef>
+		</value>
+	</Operation>
+	<Operation Class="PatchOperationReplace">
+		<xpath>Defs/RecipeDef[defName="Make_ComponentSpacer"]</xpath>
+		<value>
+		<RecipeDef>
+		<defName>Make_ComponentSpacer</defName>
+		<label>Make self-sealing fasteners</label>
+		<description>Make self-sealing fasteners. Spacer tech. Produces 10.</description>
+		<jobString>Making self-sealing fasteners.</jobString>
+		<workAmount>3500</workAmount>
+		<workSpeedStat>SmithingSpeed</workSpeedStat>
+		<effectWorking>Smith</effectWorking>
+		<soundWorking>Recipe_Machining</soundWorking>
+		<recipeUsers>
+			<li>AdvToolBench</li>
+		</recipeUsers>
+		<ingredients>
+			<li>
+				<filter>
+					<categories>
+						<li>SuperBar</li>
+					</categories>
+				</filter>
+				<count>20</count>
+			</li>
+			<li>
+				<filter>
+					<categories>
+						<li>Plastics</li>
+					</categories>
+				</filter>
+				<count>10</count>
+			</li>
+		</ingredients>
+		<fixedIngredientFilter>
+			<categories>
+				<li>SuperBar</li>
+				<li>Plastics</li>
+			</categories>
+		</fixedIngredientFilter>
+		<products>
+			<ComponentSpacer>10</ComponentSpacer>
+		</products>
+		<skillRequirements>
+			<Crafting>9</Crafting>
+		</skillRequirements>
+		<workSkill>Crafting</workSkill>
+		<workSkillLearnFactor>0.8</workSkillLearnFactor>
+	</RecipeDef>
+		</value>
+	</Operation>
+</Patch>
