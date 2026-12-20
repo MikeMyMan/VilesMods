@@ -269,6 +269,7 @@
 		</ingredients>
 		<fixedIngredientFilter>
 			<thingDefs>
+				<li>Ash</li>
 				<li>Hide_LightAnimalSkin</li>
 				<li>Salt</li>
 			</thingDefs>

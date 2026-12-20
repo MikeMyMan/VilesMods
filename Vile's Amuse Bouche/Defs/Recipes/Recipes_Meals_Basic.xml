@@ -57,12 +57,10 @@
 				<li>Alcohol_Cider</li>
 			</thingDefs>
 			<categories>
+				<li>FruitFoodRaw</li>
 				<li>ExtraPlantFoodRaw</li>
 				<li>BasicPlantFoodRaw</li>
 			</categories>
-			<specialFiltersToDisallow>
-				<li>AllowPlantFood</li>
-			</specialFiltersToDisallow>
 		</fixedIngredientFilter>
 		<defaultIngredientFilter>
 			<thingDefs>
@@ -73,6 +71,7 @@
 				<li>Alcohol_Cider</li>
 			</thingDefs>
 			<categories>
+				<li>FruitFoodRaw</li>
 				<li>ExtraPlantFoodRaw</li>
 				<li>BasicPlantFoodRaw</li>
 			</categories>
@@ -136,10 +135,12 @@
 		</products>
 		<fixedIngredientFilter>
 			<thingDefs>
+				<li>Pasta</li>
 				<li>RawGiantLeaf</li>
 				<li>Rawmushroom</li>
 			</thingDefs>
 			<categories>
+				<li>ExtraPlantFoodRaw</li>
 				<li>MeatRaw</li>
 				<li>BasicPlantFoodRaw</li>
 				<li>MeatSubRaw</li>
@@ -150,10 +151,12 @@
 		</fixedIngredientFilter>
 		<defaultIngredientFilter>
 			<thingDefs>
+				<li>Pasta</li>
 				<li>RawGiantLeaf</li>
 				<li>Rawmushroom</li>
 			</thingDefs>
 			<categories>
+				<li>ExtraPlantFoodRaw</li>
 				<li>MeatRaw</li>
 				<li>BasicPlantFoodRaw</li>
 				<li>MeatSubRaw</li>

@@ -104,7 +104,6 @@
 		<designationCategory>Production</designationCategory>
 		<interactionCellOffset>(0,0,-1)</interactionCellOffset>
 		<recipes>
-			<li>MakePoutine</li>
 		</recipes>
 		<tickerType>Normal</tickerType>
 		<comps>

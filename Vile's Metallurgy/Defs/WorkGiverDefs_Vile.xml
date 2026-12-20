@@ -35,4 +35,16 @@
 		<verb>doing pottery bills</verb>
 		<gerund>doing pottery bills at</gerund>
 	</WorkGiverDef>
+	<!-- burning apparel and drugs is hauling work in HSK; the fire pit only had a crafting work giver -->
+	<WorkGiverDef ParentName="WorkGiverPrioritizeSustains">
+		<defName>DoBillsFirePitBurn</defName>
+		<label>burn things at fire pit</label>
+		<workType>Hauling</workType>
+		<priorityInType>100</priorityInType>
+		<fixedBillGiverDefs>
+			<li>FirePit</li>
+		</fixedBillGiverDefs>
+		<verb>burn</verb>
+		<gerund>burning things at</gerund>
+	</WorkGiverDef>
 </Defs>
