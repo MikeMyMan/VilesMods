@@ -8,24 +8,18 @@
 	<match Class="PatchOperationSequence">
 	<success>Always</success>
 			<operations>
-				<li Class="PatchOperationRemove">
-					<xpath>Defs/RecipeDef[defName="CookMealFineBulk"]/recipeUsers</xpath>
+				<li Class="PatchOperationAdd"> <!-- its benches are inherited, so there was nothing to remove -->
+					<xpath>Defs/RecipeDef[defName="CookMealFineBulk"]</xpath>
+					<value><recipeUsers Inherit="False" /></value>
 				</li>
-				<li Class="PatchOperationRemove">
-					<xpath>Defs/RecipeDef[defName="CookMealFineBulk_Meat"]/recipeUsers</xpath>
-				</li>
-				<li Class="PatchOperationRemove">
-					<xpath>Defs/RecipeDef[defName="CookMealFineBulk_Veg"]/recipeUsers</xpath>
-				</li>
-				<li Class="PatchOperationRemove">
-					<xpath>Defs/RecipeDef[defName="CookMealLavishBulk"]/recipeUsers</xpath>
+				<!-- removed: HSK no longer has CookMealFineBulk_Meat -->
+				<!-- removed: HSK no longer has CookMealFineBulk_Veg -->
+				<li Class="PatchOperationAdd"> <!-- its benches are inherited, so there was nothing to remove -->
+					<xpath>Defs/RecipeDef[defName="CookMealLavishBulk"]</xpath>
+					<value><recipeUsers Inherit="False" /></value>
 				</li>	
-				<li Class="PatchOperationRemove">
-					<xpath>Defs/RecipeDef[defName="CookMealLavishBulk_Meat"]/recipeUsers</xpath>
-				</li>	
-				<li Class="PatchOperationRemove">
-					<xpath>Defs/RecipeDef[defName="CookMealLavishBulk_Veg"]/recipeUsers</xpath>
-				</li>	
+				<!-- removed: HSK no longer has CookMealLavishBulk_Meat -->	
+				<!-- removed: HSK no longer has CookMealLavishBulk_Veg -->	
 				<li Class="PatchOperationRemove">
 					<xpath>Defs/RecipeDef[defName="CookMeatSoup"]/recipeUsers</xpath>
 				</li>

@@ -504,9 +504,6 @@
 						<categories>
 							<li>MeatRaw</li>
 						</categories>
-						<specialFiltersToDisallow>
-							<li>AllowPlantFood</li>
-						</specialFiltersToDisallow>
 					</fixedIngredientFilter>
 					</value>
         			</li>
