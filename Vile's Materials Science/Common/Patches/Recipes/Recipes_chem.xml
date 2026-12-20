@@ -8,14 +8,7 @@
 	<match Class="PatchOperationSequence">
 	<success>Always</success>
 		<operations>
-			<li Class="PatchOperationReplace">
-				<xpath>Defs/RecipeDef[defName="MakeNapalm"]/recipeUsers</xpath>
-				<value>
-                   <recipeUsers>
-                       <li>TableChemlab</li>
-                    </recipeUsers>
-				</value>
-			</li>
+			<!-- removed: MakeNapalm has no recipeUsers, the benches list it themselves -->
  	        <li Class="PatchOperationReplace">
 				<xpath>Defs/RecipeDef[defName="MakeNapalm"]/ingredients</xpath>
 				<value>
@@ -40,7 +33,7 @@
 				</value>
 			</li>
 		  <li Class="PatchOperationReplace">
-				<xpath>Defs/RecipeDef[defName="MakeNapalm"]/ingredients</xpath>
+				<xpath>Defs/RecipeDef[defName="MakeNapalm"]/fixedIngredientFilter</xpath>
 				<value>
                      <fixedIngredientFilter>
                         <thingDefs>
@@ -80,14 +73,7 @@
 			</li>
 			
 			
-			<li Class="PatchOperationReplace">
-				<xpath>Defs/RecipeDef[defName="MakePowder"]/products</xpath>
-				<value>
-                 <products>
-					<BlackPowder>20</BlackPowder>
-				</products>
-				</value>
-			</li>
+			<!-- removed: HSK's MakePowder now makes nitrocellulose (Powder), which its ammo recipes need -->
             
             
 		</operations>
