@@ -33,30 +33,15 @@
 					<Cleanliness>5</Cleanliness>
 				</value>
 			</li>
-			<li Class="PatchOperationAdd">
-				<xpath>Defs/ThingDef[defName="industrial_single_bed" or defName="industrial_double_bed"]/statBases</xpath> <!-- Matress -->
-				<value>
-					<Cleanliness>6</Cleanliness>
-				</value>
-			</li>
-			<li Class="PatchOperationAdd">
-				<xpath>Defs/ThingDef[defName="prison_single_bed_RT" or defName="prison_single_bed_LB"]/statBases</xpath> <!-- Matress -->
-				<value>
-					<Cleanliness>4</Cleanliness>
-				</value>
-			</li>
+			<!-- removed: HSK no longer has the industrial beds, and a failed step ends the whole sequence -->
+			<!-- removed: HSK no longer has the prison beds, and a failed step ends the whole sequence -->
 			<li Class="PatchOperationAdd">
 				<xpath>Defs/ThingDef[defName="MilleniumBed" or defName="MilleniumDoubleBed" or defName="RoyalBed"]/statBases</xpath> <!-- Matress -->
 				<value>
 					<Cleanliness>7</Cleanliness>
 				</value>
 			</li>
-			<li Class="PatchOperationAdd">
-				<xpath>Defs/ThingDef[defName="PodBed" or defName="space_double_bed" or defName="cryo_single_bed" or defName="cryo_double_bed"]/statBases</xpath> <!-- Matress -->
-				<value>
-					<Cleanliness>9</Cleanliness>
-				</value>
-			</li>
+			<!-- removed: HSK no longer has the pod, space and cryo beds, and a failed step ends the whole sequence -->
 			<li Class="PatchOperationAdd">
 				<xpath>Defs/ThingDef[defName="HospitalBed"]/statBases</xpath>
 				<value>
@@ -190,7 +175,7 @@
 			</li>
 			<!-- PRODUCTION -->
 			<li Class="PatchOperationAdd">
-				<xpath>Defs/ThingDef[defName="TableGrill" or thingDef="CandyTable" or thingDef="MillElectric" or thingDef="ElectricBrewery" or thingDef="DrugLab" or thingDef="TableCoffee" or thingDef="Canningstove" or thingDef="soylenttable" or defName="meditable"]/statBases</xpath>
+				<xpath>Defs/ThingDef[defName="TableGrill" or defName="MillElectric" or defName="DrugLab" or defName="TableCoffee" or defName="Canningstove" or defName="soylenttable" or defName="meditable"]/statBases</xpath>
 				<value>
 					<Cleanliness>1</Cleanliness>
 				</value>
