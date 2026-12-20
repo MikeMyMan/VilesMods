@@ -79,6 +79,7 @@
 		</ingredients>
 		<fixedIngredientFilter>
 			<thingDefs>
+				<li>RawAlgae</li>
 						<li>RawPotatoes</li>
 						<li>RawCorn</li>
 						<li>Rawbean</li>
