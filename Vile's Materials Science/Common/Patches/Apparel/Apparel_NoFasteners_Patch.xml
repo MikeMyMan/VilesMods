@@ -113,16 +113,7 @@
 				</value>
 			 </li>
             <!-- Tcaravaneers hat, fedora  -->
-            <li Class="PatchOperationReplace">
-				<xpath>Defs/ThingDef[defName="Apparello_Sandtrader"
-                    or defName="Apparello_Fedora"]/costList</xpath>
-				<value>
-					<costList>
-                        <SewingKit>2</SewingKit>
-                        <Compaste>4</Compaste>
-                    </costList>
-				</value>
-			 </li>
+            <!-- removed: HSK no longer has these hats, and a failed step ends the whole sequence -->
              <!-- holstered chaps, tshirt, urban shirt  -->
             <li Class="PatchOperationReplace">
 				<xpath>Defs/ThingDef[defName="Apparello_Holser"
@@ -135,14 +126,7 @@
 				</value>
 			 </li>
             <!-- Bandit scarf -->
-            <li Class="PatchOperationReplace">
-				<xpath>Defs/ThingDef[defName="Apparello_Bandit"]/costList</xpath>
-				<value>
-					<costList>
-                        <Compaste>8</Compaste>
-                    </costList>
-				</value>
-			 </li>
+            <!-- removed: HSK no longer has Apparello_Bandit, and a failed step ends the whole sequence -->
             <!-- dinner jacket -->
              <li Class="PatchOperationReplace"> 
 				<xpath>Defs/ThingDef[defName="Apparel_Cassie"]/costList</xpath>
@@ -153,16 +137,7 @@
 				</value>
 			 </li>
              <!-- bib, cook aprons -->
-             <li Class="PatchOperationReplace"> 
-				<xpath>Defs/ThingDef[defName="Apparello_Smithaprontosaurus"
-                    or defName="Apparello_Cookaprontosaurus"]/costList</xpath>
-				<value>
-					<costList>
-                        <SewingKit>1</SewingKit>
-                        <Compaste>8</Compaste>
-                    </costList>
-				</value>
-			 </li>
+             <!-- removed: HSK no longer has these aprons, and a failed step ends the whole sequence -->
             <!-- flak vest -->
              <li Class="PatchOperationReplace"> 
 				<xpath>Defs/ThingDef[defName="Apparel_FlakVest"]/costList</xpath>
@@ -174,16 +149,7 @@
 				</value>
 			 </li>
              <!-- mining vest -->
-             <li Class="PatchOperationReplace"> 
-				<xpath>Defs/ThingDef[defName="Apparel_FlakVest"
-                    or defName="MiningVest"]/costList</xpath>
-				<value>
-					<costList>
-                        <SewingKit>4</SewingKit>
-                        <Modacrylic>10</Modacrylic>
-                    </costList>
-				</value>
-			 </li>
+             <!-- removed: meant for MiningVest, which is gone; it would overwrite the flak vest cost above -->
             
 
 		</operations>

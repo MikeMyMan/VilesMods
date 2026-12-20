@@ -70,14 +70,7 @@
 				</value>
 			 </li>
               <!-- chef jacket-->
-              <li Class="PatchOperationReplace">
-				<xpath>Defs/ThingDef[defName="Apparel_FSChefJacket"]/costList</xpath>
-				<value>
-					<costList>
-                        <SewingKit>1</SewingKit>
-                    </costList>
-				</value>
-			 </li>
+              <!-- removed: HSK no longer has Apparel_FSChefJacket, and a failed step ends the whole sequence -->
             
  <!-- OTHER INDUSTRIAL -->
               <!-- spurred boots-->
@@ -91,28 +84,9 @@
 				</value>
 			 </li>
              <!-- MP ARMOR-->
-              <li Class="PatchOperationReplace">
-				<xpath>Defs/ThingDef[defName="Marine_Armor"]/costList</xpath>
-				<value>
-                    <costList>
-                        <SewingKit>4</SewingKit>
-                        <Kevlar>30</Kevlar>
-                        <SyntheticFibers>16</SyntheticFibers>
-                        <Compaste>25</Compaste>
-                    </costList>
-				</value>
-			 </li>
+              <!-- removed: HSK no longer has Marine_Armor, and a failed step ends the whole sequence -->
               <!-- constructors trousers-->
-              <li Class="PatchOperationReplace">
-				<xpath>Defs/ThingDef[defName="Marine_Armor"]/costList</xpath>
-				<value>
-                        <costList>
-                            <SewingKit>5</SewingKit>
-                            <Modacrylic>10</Modacrylic>
-                            <Compaste>15</Compaste>
-                        </costList>
-				</value>
-			 </li>
+              <!-- removed: HSK no longer has Marine_Armor, and a failed step ends the whole sequence -->
               <!-- respirator -->
               <li Class="PatchOperationReplace">
 				<xpath>Defs/ThingDef[defName="Apparel_Respirator"]/costList</xpath>
@@ -125,16 +99,7 @@
 				</value>
 			 </li>
              <!-- Ballistic shield -->
-              <li Class="PatchOperationReplace">
-				<xpath>Defs/ThingDef[defName="BallisticShield"]/costList</xpath>
-				<value>
-                       <costList>
-                            <ComponentIndustrial>3</ComponentIndustrial>
-                           <ReinforcedGlass>5</ReinforcedGlass>
-                            <Kevlar>10</Kevlar>
-                        </costList>
-				</value>
-			 </li>
+              <!-- removed: HSK no longer has BallisticShield, and a failed step ends the whole sequence -->
             
 		</operations>
 		</match>
