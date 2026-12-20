@@ -373,30 +373,8 @@
 			<!-- Bauxite -->
 			
 			
-			<li Class="PatchOperationReplace">
-				<xpath>Defs/ThingDef[defName="WeatheredOreAluminium"]/randomlyDropResources</xpath>
-				<value>
-					  <randomlyDropResources>
-						  <li>
-							<ResourceDefName>Aluminium</ResourceDefName>
-							<DropProbability>6</DropProbability>
-							<CountPerDrop>10</CountPerDrop>
-						  </li>
-						</randomlyDropResources>
-				</value>
-			</li>
-			<li Class="PatchOperationReplace">
-				<xpath>Defs/ThingDef[defName="SolidOreAluminium"]/randomlyDropResources</xpath>
-				<value>
-					  <randomlyDropResources>
-						  <li>
-							<ResourceDefName>Aluminium</ResourceDefName>
-							<DropProbability>9</DropProbability>
-							<CountPerDrop>10</CountPerDrop>
-						  </li>
-						</randomlyDropResources>
-				</value>
-			</li>
+			<!-- removed: HSK no longer has WeatheredOreAluminium, and a failed step ends the whole sequence -->
+			<!-- removed: HSK no longer has SolidOreAluminium, and a failed step ends the whole sequence -->
 			<li Class="PatchOperationReplace">
 				<xpath>Defs/ThingDef[defName="HewnOreAluminium"]/randomlyDropResources</xpath>
 				<value>
