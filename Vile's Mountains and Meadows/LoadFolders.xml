@@ -1,9 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <loadFolders>
-  <!-- The BiomesKit folders (dll + world gen step + PlanetLayerDef patch) load only
-       when World Map Beautification Project is not active: WMBP ships its own BiomesKit, which already provides
-       every BiomesKit class/field this mod uses and creates BiomesKitWorldGenStep itself. Loading both gives
-       "Adding duplicate WorldGenStepDef name: BiomesKitWorldGenStep" and two copies of the BiomesKit types. -->
+  <!-- BiomesKit.dll loads only without World Map Beautification Project: WMBP ships its own BiomesKit with the same
+       classes. WMBP also adds a world gen step called BiomesKitWorldGenStep, but to no planet layer. This mod therefore
+       has its own step, VileBiomesWorldGenStep; without it none of its biomes appear in the world. -->
   <v1.6>
     <li>/</li>
     <li>1.6</li>

@@ -56,9 +56,6 @@
 				<li>MintLeaves</li>
 				<li>Rawonion</li>
 			</thingDefs>
-			<specialFiltersToDisallow>
-				<li>AllowPlantFood</li>
-			</specialFiltersToDisallow>
 		</fixedIngredientFilter>
 		<defaultIngredientFilter>
 			<categories>
