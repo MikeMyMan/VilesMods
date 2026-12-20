@@ -99,6 +99,7 @@
 		<products>
 			<ComponentSpacer>10</ComponentSpacer>
 		</products>
+		<researchPrerequisite>Components_D1</researchPrerequisite> <!-- HSK's; the definition in Defs names none -->
 		<skillRequirements>
 			<Crafting>9</Crafting>
 		</skillRequirements>
