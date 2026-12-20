@@ -13,6 +13,7 @@
 
 	</modDependencies>
   <loadAfter>
+		<li>hsk.module.mods</li>
     <li>Nif.VanillaFences</li>
   </loadAfter>
   <description>

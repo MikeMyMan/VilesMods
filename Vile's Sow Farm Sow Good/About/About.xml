@@ -23,6 +23,7 @@
 <loadBefore>
 </loadBefore>
 <loadAfter>
+		<li>hsk.module.mods</li>
 	<li>xenomacabre.HSKBiomes</li>
 	<li>ViTech.HCSKWood</li>
 	

@@ -26,6 +26,7 @@
     <li>xenomacabre.HSKBiomes</li>
   </loadBefore>
   <loadAfter>
+		<li>hsk.module.mods</li>
     <li>Ludeon.RimWorld</li>
     <li>Ludeon.RimWorld.Royalty</li>
     <li>brrainz.harmony</li>

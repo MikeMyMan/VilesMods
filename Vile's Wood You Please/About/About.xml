@@ -20,6 +20,7 @@
 	<loadBefore>
 	</loadBefore>
 	<loadAfter>
+		<li>hsk.module.mods</li>
 	</loadAfter>
 	<incompatibleWith>
 	</incompatibleWith>

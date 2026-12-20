@@ -105,8 +105,9 @@ This is the final major part of the Vile's series of overhaul mods for Hardcore 
 		</li>
 	</modDependencies>
 	<loadAfter>
+		<li>hsk.module.mods</li>
 		<li>Dubwise.Rimefeller</li>
-		<li>vdubwise.rimatomics</li>
+		<li>dubwise.rimatomics</li>
 		<li>vitech.metallurgy</li>
 		<li>brrainz.harmony</li>
 		<li>Ludeon.RimWorld</li>

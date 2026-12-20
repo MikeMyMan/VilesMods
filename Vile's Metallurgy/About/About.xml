@@ -46,6 +46,7 @@
 		
 	</modDependencies>
 	<loadAfter>
+		<li>hsk.module.mods</li>
 		<li>ViTech.MedievalOverhaul</li>
 	</loadAfter>
 	<description>

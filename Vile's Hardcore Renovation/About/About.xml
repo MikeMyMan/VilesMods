@@ -31,6 +31,7 @@
 
 </loadBefore>
 <loadAfter>
+		<li>hsk.module.mods</li>
 	<li>notfood.SeedsPlease</li>
 	<li>skyarkhangel.FencesAndFloorsVileUpdate</li>
 	<li>ViTech.HCSKWood</li>
