@@ -76,8 +76,8 @@
 	</RecipeDef>
 	
 	 <RecipeDef Class="UniversalFermenterSK.RecipeDef_UF">
-		<defName>ExtractOliveOilWindmill</defName>
-		<label>extract olive oil (fuel, x60)</label>
+		<defName>ExtractVegOilWindmill</defName>
+		<label>extract vegetable oil (fuel) from seeds (x100)</label>
 		<description>Exctact oil from seed used for fueling lamps and for making candles. Burns longer than animal oils.</description>
 		<jobString>Extracting vegetable oil.</jobString>
 		<effectWorking>Cook</effectWorking>

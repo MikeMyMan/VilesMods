@@ -22,6 +22,7 @@
 			<li>TemperateSwampArchipelago_Fresh</li>
 			<li>TropicalSwampArchipelago</li>
 			<li>TropicalSwampArchipelago_Fresh</li>
+			<li MayRequire="vileheathen.mountainsmeadows">MaquisShrubland</li>
 		</naturalBiomes>
 		</value>
     </Operation>
@@ -62,6 +63,7 @@
 			<li>TemperateSwampArchipelago_Fresh</li>
 			<li>TropicalSwampArchipelago</li>
 			<li>TropicalSwampArchipelago_Fresh</li>
+			<li MayRequire="vileheathen.mountainsmeadows">MaquisShrubland</li>
 		</naturalBiomes>
 		</value>
     </Operation>
@@ -120,9 +122,27 @@
 			<li>TropicalSwampArchipelago_Fresh</li>
 			<li MayRequire="vileheathen.mountainsmeadows">Prairie</li>
 						<li MayRequire="vileheathen.mountainsmeadows">MixedForest</li>
+			<li MayRequire="vileheathen.mountainsmeadows">MaquisShrubland</li>
 		</naturalBiomes>
 	</value>
     </Operation>
 	
 	
+	<!-- the lists above replace HSK's, so give the fish back the biomes HMC Biomes adds to them -->
+	<Operation Class="PatchOperationAdd">
+		<xpath>Defs/PawnKindDef[defName="PawnKindDefFishSduiggles" or defName="PawnKindDefFishMashgon" or defName="PawnKindDefFishBlueblade"]/naturalBiomes</xpath>
+		<value>
+			<li MayRequire="arpomo6.hmc.biomes">HmcIronWoodForest</li>
+			<li MayRequire="arpomo6.hmc.biomes">HmcSavanna</li>
+			<li MayRequire="arpomo6.hmc.biomes">HmcBambooGrove</li>
+			<li MayRequire="arpomo6.hmc.biomes">HmcRedwoodForest</li>
+		</value>
+	</Operation>
+	<Operation Class="PatchOperationAdd">
+		<xpath>Defs/PawnKindDef[defName="PawnKindDefFishTailteeth"]/naturalBiomes</xpath>
+		<value>
+			<li MayRequire="arpomo6.hmc.biomes">HmcSavanna</li>
+			<li MayRequire="arpomo6.hmc.biomes">HmcBambooGrove</li>
+		</value>
+	</Operation>
 </Patch>
