@@ -49,7 +49,7 @@ Commercially pure aluminium is the lightest weight metal available. It has super
 				<li>RARBar</li>
 			</thingCategories>
 			<stuffProps>
-				<appearance>Cladding</appearance>
+				<appearance MayRequire="xenomacabre.hcskwallsandfloorsreduxeno">Cladding</appearance>
 				<categories DeepReplace="true">
 					<li>Metallic</li>
 					<li>StrongMetallic</li>
@@ -123,7 +123,7 @@ Brass is a conductive copper-zinc alloy. It's tougher than bronze, but softer so
 				<Bulk>0.35</Bulk>
 			</statBases>
 			<stuffProps>
-				<appearance>Panel</appearance>
+				<appearance MayRequire="xenomacabre.hcskwallsandfloorsreduxeno">Panel</appearance>
 				<stuffAdjective>Brass</stuffAdjective>
 				<categories DeepReplace="true">
 					<li>Metallic</li>
@@ -294,7 +294,7 @@ Depleted Uranium Alloy is created by refining Uranium Ore through a Gas Centrifu
 				<Bulk>0.35</Bulk>
 			</statBases>
 			<stuffProps>
-				<appearance>Panel</appearance>
+				<appearance MayRequire="xenomacabre.hcskwallsandfloorsreduxeno">Panel</appearance>
 				<categories DeepReplace="true">
 					<li>Metallic</li>
 					<li>HeavyMetallic</li>

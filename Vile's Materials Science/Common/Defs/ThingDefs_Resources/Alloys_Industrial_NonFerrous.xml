@@ -45,7 +45,7 @@ Anodizing is a chemical process that not only colors and adds beauty to the 3003
 		</thingCategories>
 		<smeltable>true</smeltable>
 		<stuffProps>
-            <appearance>Cladding</appearance>
+            <appearance MayRequire="xenomacabre.hcskwallsandfloorsreduxeno">Cladding</appearance>
 			<stuffAdjective>3003 Aluminium</stuffAdjective>
 			<categories>
 				<li>Metallic</li>

@@ -138,7 +138,7 @@ Spring steel is one of the toughest industrial steels. Part of this comes from i
 		</thingCategories>
 		<smeltable>true</smeltable>
 		<stuffProps>
-            <appearance>Panel</appearance>
+            <appearance MayRequire="xenomacabre.hcskwallsandfloorsreduxeno">Panel</appearance>
 			<stuffAdjective>Spring Steel</stuffAdjective>
 			<categories>
 				<li>Metallic</li>

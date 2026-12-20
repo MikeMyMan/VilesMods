@@ -67,7 +67,7 @@
             <li Class="PatchOperationAdd">
 				<xpath>Defs/ThingDef[defName="CrucibleSteel"]/stuffProps</xpath>
 				<value>
-                    <appearance>Panel</appearance>
+                    <appearance MayRequire="xenomacabre.hcskwallsandfloorsreduxeno">Panel</appearance>
 				</value>
 			</li>
             <li Class="PatchOperationAdd">

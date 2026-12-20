@@ -189,7 +189,7 @@ Tools Recommended: Bladed (fair)
 				<Bulk>0.35</Bulk>
 			</statBases>
 			<stuffProps>
-				<appearance>Panel</appearance>
+				<appearance MayRequire="xenomacabre.hcskwallsandfloorsreduxeno">Panel</appearance>
 				<stuffAdjective>Stainless Steel</stuffAdjective>
 				<categories DeepReplace="true">
 					<li>Metallic</li>

@@ -209,7 +209,7 @@ Half Nickel, half titanium. It's an important alloy used for high tech actuators
 			</statBases>
 			<slagDef>ChunkSlagSteel</slagDef>
 			<stuffProps>
-				<appearance>Panel</appearance>
+				<appearance MayRequire="xenomacabre.hcskwallsandfloorsreduxeno">Panel</appearance>
 				<categories DeepReplace="true">
 					<li>Metallic</li>
 					<li>StrongMetallic</li>

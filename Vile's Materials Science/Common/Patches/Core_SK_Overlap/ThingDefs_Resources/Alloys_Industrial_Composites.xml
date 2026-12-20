@@ -55,7 +55,7 @@ High-density polyethylene is one of the three main commodity plastics. It can be
 			</thingCategories>
 			<smeltable>true</smeltable>
 			<stuffProps>
-				<appearance>Cladding</appearance>
+				<appearance MayRequire="xenomacabre.hcskwallsandfloorsreduxeno">Cladding</appearance>
 				<stuffAdjective>HDPE</stuffAdjective>
 				<categories DeepReplace="true">
 					<li>Plastic</li>
