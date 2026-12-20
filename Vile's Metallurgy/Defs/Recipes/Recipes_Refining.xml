@@ -46,6 +46,10 @@
 		</skillRequirements>
 		<workSkill>Crafting</workSkill>
 		<workSkillLearnFactor>0.8</workSkillLearnFactor>
+		<researchPrerequisite>Metallurgy_B2</researchPrerequisite>
+		<recipeUsers>
+			<li>FueledSmithy</li>
+		</recipeUsers>
 	</RecipeDef>
 
 	<RecipeDef>
@@ -145,6 +149,10 @@
 		</skillRequirements>
 		<workSkill>Crafting</workSkill>
 		<workSkillLearnFactor>0.8</workSkillLearnFactor>
+		<researchPrerequisite>Metallurgy_B2</researchPrerequisite>
+		<recipeUsers>
+			<li>FueledSmithy</li>
+		</recipeUsers>
 	</RecipeDef>
 
 	<RecipeDef>

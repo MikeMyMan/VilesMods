@@ -415,10 +415,6 @@
 			<li>PlaceWorker_ShowFacilitiesConnections</li>
 			<li>PlaceWorker_ReportWorkSpeedPenalties</li>
 		</placeWorkers>
-		<recipes>
-			<li>MakeWroughtIron_Forge</li>
-			<li>MakeForgeWeldedSteel_Smithy</li>
-		</recipes>
 		<researchPrerequisites>
 			<li>Metallurgy_B2</li>
 		</researchPrerequisites>
