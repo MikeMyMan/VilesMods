@@ -92,6 +92,7 @@
 				<xpath>Defs/ThingDef[defName="Apparel_Respirator"]/costList</xpath>
 				<value>
                         <costList>
+                            <Cloth>15</Cloth> <!-- kept from HSK: without a fabric the pawn cannot start the unfinished item -->
                             <ActivatedCarbon>5</ActivatedCarbon>
                             <SewingKit>2</SewingKit>
                             <Paraffins>5</Paraffins>
