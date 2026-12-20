@@ -15,11 +15,11 @@
 		<displayName>HSK Fences and Floors: Vile's Patch</displayName>
 		<downloadUrl>https://github.com/xenomacabre/VilesMods</downloadUrl>
 	</li>
-	<li>
-		<packageId>skyarkhangel.realisticterraform</packageId>
-		<displayName>HMC Realistic Terraforming</displayName>
-		<downloadUrl>https://github.com/skyarkhangel/Hardcore-SK</downloadUrl>
-	</li>
+		<li>
+			<packageId>jamaicancastle.RF.fertilefields</packageId>
+			<displayName>Fertile Fields (part of Hardcore SK)</displayName>
+			<downloadUrl>https://github.com/HardcoreSK/Hardcore-SK</downloadUrl>
+		</li>
 	<li>
 		<packageId>ViTech.HCSKWood</packageId>
 		<displayName>Wood You Please</displayName>
