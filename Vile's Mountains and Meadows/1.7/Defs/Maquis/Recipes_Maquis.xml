@@ -145,7 +145,7 @@
 			<FermentedOlives>10</FermentedOlives>
 		</products>
 		<recipeUsers>
-			<li>PicklingStation</li>
+			<li MayRequire="vitech.hcskamusebouche">PicklingStation</li>
 		</recipeUsers>
 		<temperatureSafe>
 			<min>0</min>

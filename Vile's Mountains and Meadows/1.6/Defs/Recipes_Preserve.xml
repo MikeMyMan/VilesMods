@@ -32,7 +32,7 @@
 			<KombuchaDrink>10</KombuchaDrink>
 		</products>
 		<recipeUsers>
-			<li>PicklingStation</li>
+			<li MayRequire="vitech.hcskamusebouche">PicklingStation</li>
 		</recipeUsers>
 		<temperatureSafe>
 			<min>0</min>
@@ -93,7 +93,7 @@
 			<PickledVeg>10 </PickledVeg>
 		</products>
 		<recipeUsers>
-			<li>PicklingStation</li>
+			<li MayRequire="vitech.hcskamusebouche">PicklingStation</li>
 		</recipeUsers>
 		<temperatureSafe>
 			<min>0</min>

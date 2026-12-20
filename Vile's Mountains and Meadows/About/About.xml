@@ -21,6 +21,11 @@
        <downloadUrl>https://github.com/xenomacabre/VilesMods</downloadUrl>
     </li>
 	
+	<li>
+        <packageId>ViTech.HCSKWood</packageId>
+        <displayName>Vile's Wood You Please</displayName>
+        <downloadUrl>https://github.com/xenomacabre/VilesMods</downloadUrl>
+    </li>
 </modDependencies>
   <loadBefore>
     <li>xenomacabre.HSKBiomes</li>
