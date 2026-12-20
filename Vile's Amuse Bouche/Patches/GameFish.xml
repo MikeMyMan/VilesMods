@@ -8,13 +8,6 @@
 
 	<!-- ThingDef balance and text differences -->
 	<Operation Class="SK.PatchOperationReplaceExtended">
-		<xpath>Defs/ThingDef[defName="ThingDefFishSduiggles"]</xpath>
-		<value Merge="true">
-			<description>lorem ipsum</description>
-		</value>
-	</Operation>
-
-	<Operation Class="SK.PatchOperationReplaceExtended">
 		<xpath>Defs/ThingDef[defName="ThingDefSaberfish"]</xpath>
 		<value Merge="true">
 			<description>Provides a lot of meat and a small amount of usable hide.</description>
@@ -504,4 +497,21 @@
 		</value>
 	</Operation>
 
+	<!-- the lists above replace HSK's, so give the fish back the biomes HMC Biomes adds to them -->
+	<Operation Class="PatchOperationAdd">
+		<xpath>Defs/PawnKindDef[defName="PawnKindDefFishSduiggles" or defName="PawnKindDefFishMashgon" or defName="PawnKindDefFishBlueblade"]/naturalBiomes</xpath>
+		<value>
+			<li MayRequire="arpomo6.hmc.biomes">HmcIronWoodForest</li>
+			<li MayRequire="arpomo6.hmc.biomes">HmcSavanna</li>
+			<li MayRequire="arpomo6.hmc.biomes">HmcBambooGrove</li>
+			<li MayRequire="arpomo6.hmc.biomes">HmcRedwoodForest</li>
+		</value>
+	</Operation>
+	<Operation Class="PatchOperationAdd">
+		<xpath>Defs/PawnKindDef[defName="PawnKindDefFishTailteeth"]/naturalBiomes</xpath>
+		<value>
+			<li MayRequire="arpomo6.hmc.biomes">HmcSavanna</li>
+			<li MayRequire="arpomo6.hmc.biomes">HmcBambooGrove</li>
+		</value>
+	</Operation>
 </Patch>

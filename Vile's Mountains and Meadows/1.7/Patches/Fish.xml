@@ -1,23 +1,25 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <Patch>
-	
-
-    <Operation Class="PatchOperationAdd">
-		<xpath>Defs/PawnKindDef[defName="PawnKindDefFishBlueblade" or
-            defName="PawnKindDefFishTailteeth" or
-            defName="ThingDefFishSduiggles" or 
-            defName="ThingDefFishMashgon"]/naturalBiomes</xpath>
+	<!-- only where Vile's Biomes has not added them already -->
+	<Operation Class="PatchOperationAdd">
+		<success>Always</success>
+		<xpath>Defs/PawnKindDef[defName="PawnKindDefFishBlueblade" or defName="PawnKindDefFishTailteeth" or defName="PawnKindDefFishSduiggles" or defName="PawnKindDefFishMashgon"]/naturalBiomes[not(li="Prairie")]</xpath>
 		<value>
 			<li>Prairie</li>
-            <li>MontaneForest</li>
-            <li>MontaneGrasslands</li>
 		</value>
-    </Operation>
-
-    
-
+	</Operation>
+	<Operation Class="PatchOperationAdd">
+		<success>Always</success>
+		<xpath>Defs/PawnKindDef[defName="PawnKindDefFishBlueblade" or defName="PawnKindDefFishTailteeth" or defName="PawnKindDefFishSduiggles" or defName="PawnKindDefFishMashgon"]/naturalBiomes[not(li="MontaneForest")]</xpath>
+		<value>
+			<li>MontaneForest</li>
+		</value>
+	</Operation>
+	<Operation Class="PatchOperationAdd">
+		<success>Always</success>
+		<xpath>Defs/PawnKindDef[defName="PawnKindDefFishBlueblade" or defName="PawnKindDefFishTailteeth" or defName="PawnKindDefFishSduiggles" or defName="PawnKindDefFishMashgon"]/naturalBiomes[not(li="MontaneGrasslands")]</xpath>
+		<value>
+			<li>MontaneGrasslands</li>
+		</value>
+	</Operation>
 </Patch>
-
-
-
-			
