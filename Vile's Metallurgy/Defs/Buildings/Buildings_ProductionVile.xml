@@ -422,10 +422,9 @@
 	</ThingDef>
 
 	<!-- ==== FINERY FORGE ==== -->
-	<ThingDef Class="SK.ThingDef_AnimatedWorktable" ParentName="SK_WorkTableFueled">
+	<ThingDef ParentName="SK_WorkTableFueled">
 		<defName>Finery</defName>
 		<label>finery forge</label>
-		<thingClass>SK.Building_AnimatedWorktable</thingClass>
 		<description>A finery is a forge that specialized in producing wrought bar iron from cast iron or bloom. The raw iron is melted and hammered into shape with a (preferrably) water-powered trip hammer, and then reheated and hammered again until the slag and much of the carbon is removed. At this stage, the melting point is too high to be melted again unless recarbonized. It can also be used to make certain products such as plate armor.</description>
 		<drawerType>MapMeshAndRealTime</drawerType>
 		<graphicData>
