@@ -33,7 +33,7 @@
 								<heatPerSecond>4</heatPerSecond>
 							</li>
 							<li Class="Rimefeller.CompProperties_Refinery">
-								<compClass>Rimefeller.CompRefineryPolymer</compClass>
+								<compClass>Rimefeller.CompRefinery</compClass>
 								<Product>Polymers</Product>
 								<StackSize>20</StackSize>
 								<BufferSize>50</BufferSize>

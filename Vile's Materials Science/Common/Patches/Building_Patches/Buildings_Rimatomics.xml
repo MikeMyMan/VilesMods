@@ -109,7 +109,7 @@
                      </value>
                 </li>
                    <li Class="PatchOperationAdd">
-                    <xpath>Defs/ThingDef[defName="coolingPipe" or defName="steamPipe" or defName="waterPipe"]</xpath>
+                    <xpath>Defs/ThingDef[defName="coolingPipe" or defName="steamPipe" or defName="waterPipe" or defName="coolingPipeHidden" or defName="steamPipeHidden" or defName="waterPipeHidden"]</xpath>
                     <value>                  
                          <costList>
                           <PipeSection>2</PipeSection>
@@ -118,7 +118,7 @@
                 </li>
                 
                <li Class="PatchOperationAdd">
-                    <xpath>Defs/ThingDef[defName="coolingPipe"]</xpath>
+                    <xpath>Defs/ThingDef[defName="coolingPipe" or defName="coolingPipeHidden"]</xpath>
                     <value>                  
                          <stuffCategories>
                             <li>CorrosionResistant</li>
@@ -126,7 +126,7 @@
                     </value>
                 </li>
                <li Class="PatchOperationAdd">
-                    <xpath>Defs/ThingDef[defName="steamPipe"]</xpath>
+                    <xpath>Defs/ThingDef[defName="steamPipe" or defName="steamPipeHidden"]</xpath>
                     <value>                  
                          <stuffCategories>
                             <li>SolidMetallic</li>
@@ -134,7 +134,7 @@
                     </value>
                 </li>
                  <li Class="PatchOperationAdd">
-                    <xpath>Defs/ThingDef[defName="waterPipe"]</xpath>
+                    <xpath>Defs/ThingDef[defName="waterPipe" or defName="waterPipeHidden"]</xpath>
                     <value>                  
                          <stuffCategories>
                             <li>StrongMetallic</li>
@@ -143,7 +143,7 @@
                 </li>
                 
                 <li Class="PatchOperationAdd">
-                    <xpath>Defs/ThingDef[defName="HighVoltage" or defName="controllerLoom"]</xpath>
+                    <xpath>Defs/ThingDef[defName="HighVoltage" or defName="controllerLoom" or defName="HighVoltageHidden" or defName="controllerLoomHidden"]</xpath>
                     <value>                  
                          <stuffCategories>
                             <li>StrongMetallic</li>
@@ -151,7 +151,7 @@
                     </value>
                 </li>
                <li Class="PatchOperationAdd">
-                    <xpath>Defs/ThingDef[defName="HighVoltage"]</xpath>
+                    <xpath>Defs/ThingDef[defName="HighVoltage" or defName="HighVoltageHidden"]</xpath>
                     <value>                  
                          <costList>
                           <Rubber>2</Rubber>
@@ -161,7 +161,7 @@
                 </li>
                 
                 <li Class="PatchOperationAdd">
-                    <xpath>Defs/ThingDef[defName="controllerLoom"]</xpath>
+                    <xpath>Defs/ThingDef[defName="controllerLoom" or defName="controllerLoomHidden"]</xpath>
                     <value>                  
                          <costList>
                           <Wire>1</Wire>
