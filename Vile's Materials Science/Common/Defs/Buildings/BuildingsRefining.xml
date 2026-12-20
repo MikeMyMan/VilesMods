@@ -235,7 +235,7 @@
 	</ThingDef>
 
 
-	<ThingDef Class="SK.ThingDef_AnimatedWorktable" ParentName="SK_WorkTable">
+	<ThingDef ParentName="SK_WorkTable">
 		<defName>InductionFurnace</defName>
 		<label>induction furnace</label>
 		<description>A furnace which produces alloys from base metals. Requires power.</description>

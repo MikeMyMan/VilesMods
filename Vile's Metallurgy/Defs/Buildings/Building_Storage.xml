@@ -45,11 +45,11 @@
 			</fixedStorageSettings>
 		</building>
 		<tickerType>Rare</tickerType>
-		<comps>
-			<li Class="SK.CompProperties_RotModified">
-				<rotmodifier>0.6</rotmodifier>
+		<modExtensions>
+			<li Class="SK.StorageRotRateExtension">
+				<rotRateFactor>0.6</rotRateFactor>
 			</li>
-		</comps>
+		</modExtensions>
 		<researchPrerequisites>
 			<li>Craft_B1</li>
 		</researchPrerequisites>
@@ -92,11 +92,11 @@
 			</fixedStorageSettings>
 		</building>
 		<tickerType>Rare</tickerType>
-		<comps>
-			<li Class="SK.CompProperties_RotModified">
-				<rotmodifier>0.55</rotmodifier>
+		<modExtensions>
+			<li Class="SK.StorageRotRateExtension">
+				<rotRateFactor>0.55</rotRateFactor>
 			</li>
-		</comps>
+		</modExtensions>
 		<constructionSkillPrerequisite>1</constructionSkillPrerequisite>
 		
 	</ThingDef>
@@ -122,11 +122,11 @@
 		<costList>
 			<ClayPot>1</ClayPot>
 		</costList>
-		<comps>
-			<li Class="SK.CompProperties_RotModified">
-				<rotmodifier>0.65</rotmodifier>
+		<modExtensions>
+			<li Class="SK.StorageRotRateExtension">
+				<rotRateFactor>0.65</rotRateFactor>
 			</li>
-		</comps>	
+		</modExtensions>	
 		<researchPrerequisites>
 			<li>Ceramics_A1</li>
 		</researchPrerequisites>
