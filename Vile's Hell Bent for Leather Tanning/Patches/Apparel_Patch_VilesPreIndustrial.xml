@@ -231,7 +231,7 @@
 		<xpath>Defs/ThingDef[defName="Slag_Plate_Improved"]/costList</xpath>
 		<value>
 			<costList>
-				<Leather_Patch>5</Leather_Patch> <!-- scraps and wire are no material: without one the pawn cannot start the unfinished item -->
+				<Rawhide>5</Rawhide> <!-- scraps and wire are no material: without one the pawn cannot start the unfinished item -->
 				<Leather_Scraps>70</Leather_Scraps>
 				<Wire>40</Wire>
 			</costList>
