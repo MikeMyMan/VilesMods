@@ -140,7 +140,7 @@
 						<li>Leather_Nightling</li>
 					</thingDefs>
 				</filter>
-				<count>5</count>
+				<count>25</count>
 			</li>
 			<li>
 				<filter>
@@ -148,7 +148,7 @@
 						<li>TalonAether</li>
 					</thingDefs>
 				</filter>
-				<count>5</count>
+				<count>25</count>
 			</li>
 		</ingredients>
 		<fixedIngredientFilter>
