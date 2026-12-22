@@ -268,6 +268,9 @@
 				<li>TemperateSwampArchipelago_Fresh</li>
 				<li>TropicalSwampArchipelago</li>
 				<li>TropicalSwampArchipelago_Fresh</li>
+				<li MayRequire="vileheathen.mountainsmeadows">Prairie</li>
+				<li MayRequire="vileheathen.mountainsmeadows">MontaneForest</li>
+				<li MayRequire="vileheathen.mountainsmeadows">MontaneGrasslands</li>
 			</naturalBiomes>
 		</value>
 	</Operation>
@@ -351,6 +354,8 @@
 				<li>TemperateSwampArchipelago_Fresh</li>
 				<li>TropicalSwampArchipelago</li>
 				<li>TropicalSwampArchipelago_Fresh</li>
+				<li MayRequire="vileheathen.mountainsmeadows">MontaneForest</li>
+				<li MayRequire="vileheathen.mountainsmeadows">MontaneGrasslands</li>
 			</naturalBiomes>
 		</value>
 	</Operation>
@@ -497,6 +502,13 @@
 		</value>
 	</Operation>
 
+	<Operation Class="PatchOperationAdd">
+		<xpath>Defs/PawnKindDef[defName="PawnKindDefFishSduiggles"]/naturalBiomes</xpath>
+		<value>
+			<li MayRequire="vileheathen.mountainsmeadows">MontaneForest</li>
+			<li MayRequire="vileheathen.mountainsmeadows">MontaneGrasslands</li>
+		</value>
+	</Operation>
 	<!-- the lists above replace HSK's, so give the fish back the biomes HMC Biomes adds to them -->
 	<Operation Class="PatchOperationAdd">
 		<xpath>Defs/PawnKindDef[defName="PawnKindDefFishSduiggles" or defName="PawnKindDefFishMashgon" or defName="PawnKindDefFishBlueblade"]/naturalBiomes</xpath>
